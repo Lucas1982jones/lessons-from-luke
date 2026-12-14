@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A little corner of the internet for notes, stories, and things worth remembering.">
+  <title>Lessons From Luke — a blog about growth</title>
+  <style>
+    :root { --ink:#202922; --muted:#667269; --paper:#f7f6f0; --green:#335b45; --line:#dfe3d9; --accent:#e9b96d; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 Georgia, 'Times New Roman', serif; }
+    a { color:inherit; }
+    .wrap { width:min(1080px, calc(100% - 40px)); margin:auto; }
+    header { padding:23px 0; border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { text-decoration:none; font:700 19px/1.2 system-ui,sans-serif; letter-spacing:.02em; }
+    .brand span { color:var(--green); }
+    nav { display:flex; gap:25px; font:14px system-ui,sans-serif; color:var(--muted); }
+    nav a { text-decoration:none; }
+    nav a:hover, .read:hover { color:var(--green); }
+    .hero { padding:76px 0 68px; display:grid; grid-template-columns:1.2fr .8fr; gap:48px; align-items:center; }
+    .eyebrow { margin:0 0 12px; color:var(--green); text-transform:uppercase; letter-spacing:.15em; font:700 11px system-ui,sans-serif; }
+    h1 { margin:0; max-width:660px; font-size:clamp(43px,7vw,76px); line-height:1.02; font-weight:400; letter-spacing:-.045em; }
+    .intro { max-width:570px; margin:23px 0 0; color:var(--muted); font-size:19px; }
+    .hero-card { min-height:260px; padding:27px; display:flex; flex-direction:column; justify-content:space-between; border-radius:5px; background:#dce5d9; overflow:hidden; position:relative; }
+    .hero-card:after { content:'✳'; position:absolute; right:14px; bottom:-70px; color:#b8c9b5; font:260px/1 Georgia,serif; transform:rotate(-17deg); }
+    .hero-card small { position:relative; z-index:1; text-transform:uppercase; letter-spacing:.12em; font:700 11px system-ui,sans-serif; color:var(--green); }
+    .hero-card strong { position:relative; z-index:1; max-width:210px; font-size:28px; font-weight:400; line-height:1.16; }
+    .section-head { display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--line); padding-bottom:13px; margin-bottom:8px; }
+    h2 { margin:0; font-size:29px; font-weight:400; letter-spacing:-.025em; }
+    .section-head a { font:13px system-ui,sans-serif; color:var(--green); text-decoration:none; }
+    .posts { display:grid; grid-template-columns:repeat(3,1fr); gap:30px; padding:17px 0 70px; }
+    article { border-top:3px solid var(--green); padding-top:15px; }
+    .date { color:var(--muted); font:12px system-ui,sans-serif; }
+    article h3 { margin:10px 0 8px; font-size:24px; line-height:1.18; font-weight:400; }
+    article p { margin:0 0 15px; color:var(--muted); font-size:15px; }
+    .read { color:var(--green); font:700 13px system-ui,sans-serif; text-decoration:none; }
+    .about { background:#e9ece4; padding:48px 0; }
+    .about-inner { display:grid; grid-template-columns:.7fr 1.3fr; gap:40px; align-items:start; }
+    .about h2 { font-size:32px; }
+    .about p { margin:0; max-width:620px; color:#4d5a50; }
+    footer { padding:24px 0; color:var(--muted); font:12px system-ui,sans-serif; }
+    footer .wrap { display:flex; justify-content:space-between; gap:20px; }
+    @media (max-width:700px) { .hero { grid-template-columns:1fr; padding:53px 0 48px; gap:30px; } .hero-card { min-height:190px; } .posts { grid-template-columns:1fr; gap:24px; padding-bottom:50px; } .about-inner { grid-template-columns:1fr; gap:10px; } nav { gap:14px; } }
+    @media (max-width:420px) { .wrap { width:min(100% - 28px,1080px); } nav { font-size:12px; gap:10px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">LESSONS <span>FROM LUKE</span></a>
+      <nav aria-label="Main navigation"><a href="#stories">Stories</a><a href="#about">About</a><a href="mailto:hello@example.com">Say hello</a></nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <p class="eyebrow">HONEST STORIES · REAL GROWTH</p>
+        <h1>I’m learning from the life I’ve lived.</h1>
+        <p class="intro">I’m Luke. I share personal stories—good and bad—and the lessons I’ve learned from my failures, choices, and fresh starts. This is my journey toward becoming the person I want to be.</p>
+      </div>
+      <div class="hero-card"><small>Currently exploring</small><strong>Turning hard-earned lessons into a better next step.</strong></div>
+    </section>
+    <section class="wrap" id="stories">
+      <div class="section-head"><h2>Latest stories</h2><a href="#about">A little about this blog →</a></div>
+      <div class="posts">
+        <article><span class="date">DECEMBER 10, 2026 · 4 MIN READ</span><h3><a href="#post-one">The choice I wish I could take back</a></h3><p>Some choices stay with you. Here’s what I learned from one of mine, and how I’m trying to do better.</p><a class="read" href="#post-one">Read the story →</a></article>
+        <article><span class="date">DECEMBER 03, 2026 · 6 MIN READ</span><h3><a href="#post-two">What failure taught me about starting again</a></h3><p>A setback changed how I think about progress—and what it means to keep going.</p><a class="read" href="#post-two">Read the story →</a></article>
+        <article><span class="date">NOVEMBER 21, 2026 · 3 MIN READ</span><h3><a href="#post-three">Becoming someone I can be proud of</a></h3><p>The small, everyday choices that help me move closer to the person I want to be.</p><a class="read" href="#post-three">Read the story →</a></article>
+      </div>
+    </section>
+    <section class="about" id="about"><div class="wrap about-inner"><h2>Why I write</h2><p>I’m Luke. I write about real experiences from my past—the good, the painful, and the choices I’d make differently now. I can’t change what happened, but I can learn from it. By sharing those lessons, I hope to keep growing into the person I want to be—and maybe help someone else feel less alone along the way.</p></div></section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Luke · Lessons From Luke</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
+
